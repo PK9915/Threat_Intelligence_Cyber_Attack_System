@@ -1,0 +1,50 @@
+BEHAVIORAL ML PROFILE MODEL RESULTS
+============================================================
+
+Dataset rows: 254187
+Behavioral features: 9
+Classes: 15
+Training samples: 203349
+Testing samples: 50838
+
+Accuracy: 0.935501
+Macro Precision: 0.715220
+Macro Recall: 0.836598
+Macro F1: 0.743700
+
+CLASSIFICATION REPORT
+============================================================
+                            precision    recall  f1-score   support
+
+                    BENIGN       1.00      0.91      0.95     32000
+                       Bot       0.30      0.99      0.46       390
+                      DDoS       0.94      0.99      0.96      4000
+             DoS GoldenEye       0.96      1.00      0.98      2057
+                  DoS Hulk       0.94      0.99      0.96      4000
+          DoS Slowhttptest       0.98      1.00      0.99      1046
+             DoS slowloris       0.98      0.99      0.98      1077
+               FTP-Patator       0.99      1.00      0.99      1186
+                Heartbleed       1.00      1.00      1.00         2
+              Infiltration       0.60      0.43      0.50         7
+                  PortScan       0.93      1.00      0.96      4000
+               SSH-Patator       0.69      0.96      0.80       644
+  Web Attack � Brute Force       0.20      0.68      0.31       294
+Web Attack � Sql Injection       0.02      0.25      0.03         4
+          Web Attack � XSS       0.20      0.38      0.27       131
+
+                  accuracy                           0.94     50838
+                 macro avg       0.72      0.84      0.74     50838
+              weighted avg       0.96      0.94      0.95     50838
+
+
+FEATURE IMPORTANCE
+============================================================
+Packet_Rate_Imbalance: 0.196332
+Flow_Byte_Intensity: 0.142557
+Byte_Rate_Imbalance: 0.134550
+Fwd_Bwd_Packet_Ratio: 0.117940
+Fwd_Bwd_Byte_Ratio: 0.113289
+Flow_Packet_Intensity: 0.112603
+Packet_Size_Ratio: 0.102693
+Activity_Ratio: 0.048511
+TCP_Flag_Count: 0.031525

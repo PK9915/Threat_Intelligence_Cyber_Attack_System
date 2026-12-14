@@ -1,0 +1,200 @@
+ATTACK BEHAVIOR PROFILES
+======================================================================
+
+The following profiles represent the average behavioral characteristics of each traffic class.
+
+
+----------------------------------------------------------------------
+ATTACK / CLASS: BENIGN
+----------------------------------------------------------------------
+Fwd_Bwd_Packet_Ratio: 1.061454
+Fwd_Bwd_Byte_Ratio: 10.788262
+Packet_Size_Ratio: 6.824741
+Packet_Rate_Imbalance: 38697.143241
+Byte_Rate_Imbalance: -0.146523
+TCP_Flag_Count: 0.756756
+Activity_Ratio: 0.007274
+Flow_Packet_Intensity: 0.051228
+Flow_Byte_Intensity: 1.731232
+
+----------------------------------------------------------------------
+ATTACK / CLASS: Bot
+----------------------------------------------------------------------
+Fwd_Bwd_Packet_Ratio: 1.106101
+Fwd_Bwd_Byte_Ratio: 7.001881
+Packet_Size_Ratio: 11.631084
+Packet_Rate_Imbalance: -0.441752
+Byte_Rate_Imbalance: -0.145362
+TCP_Flag_Count: 1.360883
+Activity_Ratio: 0.000006
+Flow_Packet_Intensity: 0.043995
+Flow_Byte_Intensity: 0.290129
+
+----------------------------------------------------------------------
+ATTACK / CLASS: DDoS
+----------------------------------------------------------------------
+Fwd_Bwd_Packet_Ratio: 0.570861
+Fwd_Bwd_Byte_Ratio: 0.004421
+Packet_Size_Ratio: 0.003458
+Packet_Rate_Imbalance: 5.380697
+Byte_Rate_Imbalance: -0.263367
+TCP_Flag_Count: 1.001700
+Activity_Ratio: 0.004984
+Flow_Packet_Intensity: 0.000075
+Flow_Byte_Intensity: 0.052132
+
+----------------------------------------------------------------------
+ATTACK / CLASS: DoS GoldenEye
+----------------------------------------------------------------------
+Fwd_Bwd_Packet_Ratio: 1.112900
+Fwd_Bwd_Byte_Ratio: 2.897942
+Packet_Size_Ratio: 1.331477
+Packet_Rate_Imbalance: 8.120735
+Byte_Rate_Imbalance: -0.582056
+TCP_Flag_Count: 1.009430
+Activity_Ratio: 0.025987
+Flow_Packet_Intensity: 0.000009
+Flow_Byte_Intensity: 0.000689
+
+----------------------------------------------------------------------
+ATTACK / CLASS: DoS Hulk
+----------------------------------------------------------------------
+Fwd_Bwd_Packet_Ratio: 1.093010
+Fwd_Bwd_Byte_Ratio: 0.042102
+Packet_Size_Ratio: 0.040983
+Packet_Rate_Imbalance: 1417.608796
+Byte_Rate_Imbalance: -0.785742
+TCP_Flag_Count: 1.002150
+Activity_Ratio: 0.000045
+Flow_Packet_Intensity: 0.001566
+Flow_Byte_Intensity: 0.039259
+
+----------------------------------------------------------------------
+ATTACK / CLASS: DoS Slowhttptest
+----------------------------------------------------------------------
+Fwd_Bwd_Packet_Ratio: 1.028379
+Fwd_Bwd_Byte_Ratio: 24.204746
+Packet_Size_Ratio: 5.189059
+Packet_Rate_Imbalance: -58.335092
+Byte_Rate_Imbalance: 0.344490
+TCP_Flag_Count: 1.254782
+Activity_Ratio: 0.215259
+Flow_Packet_Intensity: 0.001580
+Flow_Byte_Intensity: 1.325217
+
+----------------------------------------------------------------------
+ATTACK / CLASS: DoS slowloris
+----------------------------------------------------------------------
+Fwd_Bwd_Packet_Ratio: 2.202913
+Fwd_Bwd_Byte_Ratio: 130.418215
+Packet_Size_Ratio: 26.512217
+Packet_Rate_Imbalance: -29.106148
+Byte_Rate_Imbalance: 0.648496
+TCP_Flag_Count: 1.293593
+Activity_Ratio: 0.075296
+Flow_Packet_Intensity: 0.001376
+Flow_Byte_Intensity: 0.033656
+
+----------------------------------------------------------------------
+ATTACK / CLASS: FTP-Patator
+----------------------------------------------------------------------
+Fwd_Bwd_Packet_Ratio: 1.034282
+Fwd_Bwd_Byte_Ratio: 0.378388
+Packet_Size_Ratio: 0.629973
+Packet_Rate_Imbalance: 3140.101297
+Byte_Rate_Imbalance: 0.140805
+TCP_Flag_Count: 1.328444
+Activity_Ratio: 0.000000
+Flow_Packet_Intensity: 0.007281
+Flow_Byte_Intensity: 0.038155
+
+----------------------------------------------------------------------
+ATTACK / CLASS: Heartbleed
+----------------------------------------------------------------------
+Fwd_Bwd_Packet_Ratio: 1.364579
+Fwd_Bwd_Byte_Ratio: 0.001921
+Packet_Size_Ratio: 0.001416
+Packet_Rate_Imbalance: 6.204862
+Byte_Rate_Imbalance: -0.996166
+TCP_Flag_Count: 1.000000
+Activity_Ratio: 0.000040
+Flow_Packet_Intensity: 0.000041
+Flow_Byte_Intensity: 0.065903
+
+----------------------------------------------------------------------
+ATTACK / CLASS: Infiltration
+----------------------------------------------------------------------
+Fwd_Bwd_Packet_Ratio: 0.967062
+Fwd_Bwd_Byte_Ratio: 44.034878
+Packet_Size_Ratio: 43.497923
+Packet_Rate_Imbalance: 2805.166412
+Byte_Rate_Imbalance: 0.865484
+TCP_Flag_Count: 1.583333
+Activity_Ratio: 0.222025
+Flow_Packet_Intensity: 0.002820
+Flow_Byte_Intensity: 0.020188
+
+----------------------------------------------------------------------
+ATTACK / CLASS: PortScan
+----------------------------------------------------------------------
+Fwd_Bwd_Packet_Ratio: 1.015393
+Fwd_Bwd_Byte_Ratio: 0.185987
+Packet_Size_Ratio: 0.174900
+Packet_Rate_Imbalance: 23.898319
+Byte_Rate_Imbalance: -0.739182
+TCP_Flag_Count: 0.999950
+Activity_Ratio: 0.000009
+Flow_Packet_Intensity: 0.070776
+Flow_Byte_Intensity: 0.250036
+
+----------------------------------------------------------------------
+ATTACK / CLASS: SSH-Patator
+----------------------------------------------------------------------
+Fwd_Bwd_Packet_Ratio: 0.695189
+Fwd_Bwd_Byte_Ratio: 0.671619
+Packet_Size_Ratio: 1.016816
+Packet_Rate_Imbalance: 398.900048
+Byte_Rate_Imbalance: -0.137675
+TCP_Flag_Count: 1.071761
+Activity_Ratio: 0.000000
+Flow_Packet_Intensity: 0.003124
+Flow_Byte_Intensity: 0.000806
+
+----------------------------------------------------------------------
+ATTACK / CLASS: Web Attack � Brute Force
+----------------------------------------------------------------------
+Fwd_Bwd_Packet_Ratio: 2.699828
+Fwd_Bwd_Byte_Ratio: 0.096269
+Packet_Size_Ratio: 0.081272
+Packet_Rate_Imbalance: 4.335752
+Byte_Rate_Imbalance: -0.008450
+TCP_Flag_Count: 1.072109
+Activity_Ratio: 0.000000
+Flow_Packet_Intensity: 0.002631
+Flow_Byte_Intensity: 0.000184
+
+----------------------------------------------------------------------
+ATTACK / CLASS: Web Attack � Sql Injection
+----------------------------------------------------------------------
+Fwd_Bwd_Packet_Ratio: 1.146825
+Fwd_Bwd_Byte_Ratio: 0.203106
+Packet_Size_Ratio: 0.188350
+Packet_Rate_Imbalance: 93.804691
+Byte_Rate_Imbalance: -0.296316
+TCP_Flag_Count: 1.428571
+Activity_Ratio: 0.000000
+Flow_Packet_Intensity: 0.012794
+Flow_Byte_Intensity: 0.000319
+
+----------------------------------------------------------------------
+ATTACK / CLASS: Web Attack � XSS
+----------------------------------------------------------------------
+Fwd_Bwd_Packet_Ratio: 2.856441
+Fwd_Bwd_Byte_Ratio: 0.009783
+Packet_Size_Ratio: 0.005949
+Packet_Rate_Imbalance: 913.542895
+Byte_Rate_Imbalance: -0.021599
+TCP_Flag_Count: 1.009202
+Activity_Ratio: 0.000000
+Flow_Packet_Intensity: 0.001566
+Flow_Byte_Intensity: 0.000103

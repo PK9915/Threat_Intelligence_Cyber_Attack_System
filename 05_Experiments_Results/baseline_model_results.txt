@@ -1,0 +1,98 @@
+======================================================================
+BASELINE RANDOM FOREST MODEL RESULTS
+======================================================================
+
+Dataset rows: 254,187
+Features used: 78
+Training rows: 203,349
+Testing rows: 50,838
+
+Behavioral features excluded:
+- Fwd_Bwd_Packet_Ratio
+- Fwd_Bwd_Byte_Ratio
+- Packet_Size_Ratio
+- Packet_Rate_Imbalance
+- Byte_Rate_Imbalance
+- TCP_Flag_Count
+- Activity_Ratio
+- Flow_Packet_Intensity
+- Flow_Byte_Intensity
+
+Accuracy: 0.9945
+Precision: 0.9942
+Recall: 0.9945
+F1 Score: 0.9943
+
+Classification Report:
+                            precision    recall  f1-score   support
+
+                    BENIGN       1.00      1.00      1.00     32000
+                       Bot       0.96      0.93      0.95       390
+                      DDoS       1.00      1.00      1.00      4000
+             DoS GoldenEye       1.00      1.00      1.00      2057
+                  DoS Hulk       1.00      1.00      1.00      4000
+          DoS Slowhttptest       0.99      1.00      1.00      1046
+             DoS slowloris       1.00      0.99      0.99      1077
+               FTP-Patator       1.00      1.00      1.00      1186
+                Heartbleed       1.00      1.00      1.00         2
+              Infiltration       1.00      0.71      0.83         7
+                  PortScan       1.00      1.00      1.00      4000
+               SSH-Patator       1.00      1.00      1.00       644
+  Web Attack � Brute Force       0.72      0.83      0.77       294
+Web Attack � Sql Injection       1.00      0.25      0.40         4
+          Web Attack � XSS       0.45      0.28      0.35       131
+
+                  accuracy                           0.99     50838
+                 macro avg       0.94      0.87      0.88     50838
+              weighted avg       0.99      0.99      0.99     50838
+
+
+Confusion Matrix:
+[[31959    16     0     0     4     1     1     0     0     0    19     0
+      0     0     0]
+ [   26   364     0     0     0     0     0     0     0     0     0     0
+      0     0     0]
+ [   13     0  3987     0     0     0     0     0     0     0     0     0
+      0     0     0]
+ [    0     0     0  2055     1     1     0     0     0     0     0     0
+      0     0     0]
+ [   16     0     0     0  3984     0     0     0     0     0     0     0
+      0     0     0]
+ [    1     0     0     0     0  1042     3     0     0     0     0     0
+      0     0     0]
+ [    3     0     0     0     1     4  1068     0     0     0     0     0
+      1     0     0]
+ [    0     0     0     0     0     0     0  1186     0     0     0     0
+      0     0     0]
+ [    0     0     0     0     0     0     0     0     2     0     0     0
+      0     0     0]
+ [    2     0     0     0     0     0     0     0     0     5     0     0
+      0     0     0]
+ [   16     0     0     0     0     0     0     0     0     0  3984     0
+      0     0     0]
+ [    1     0     0     0     0     0     0     0     0     0     0   643
+      0     0     0]
+ [    5     0     0     0     0     0     0     0     0     0     0     0
+    243     0    46]
+ [    1     0     0     0     0     0     0     0     0     0     0     0
+      2     1     0]
+ [    1     0     0     1     0     0     0     0     0     0     0     0
+     92     0    37]]
+
+Top 15 Baseline Features:
+                    Feature  Importance
+           Destination Port    0.055299
+    Init_Win_bytes_backward    0.040089
+       Avg Bwd Segment Size    0.028104
+              Bwd Packets/s    0.025796
+              Flow Duration    0.025156
+             Flow Packets/s    0.025146
+      Fwd Packet Length Max    0.024647
+               Flow IAT Std    0.024463
+Total Length of Bwd Packets    0.024194
+          Bwd Header Length    0.024014
+      Bwd Packet Length Max    0.023885
+          Max Packet Length    0.023847
+                Fwd IAT Max    0.022592
+          Subflow Bwd Bytes    0.022556
+              Flow IAT Mean    0.022506

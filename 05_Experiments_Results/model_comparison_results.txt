@@ -1,0 +1,24 @@
+BASELINE VS BEHAVIORAL MODEL COMPARISON
+============================================================
+
+Dataset rows: 254187
+Baseline features: 78
+Behavioral features added: 9
+
+BASELINE MODEL
+Accuracy: 0.9944
+Precision: 0.9942
+Recall: 0.9944
+F1 Score: 0.9943
+
+BEHAVIORAL MODEL
+Accuracy: 0.9942
+Precision: 0.9940
+Recall: 0.9942
+F1 Score: 0.9940
+
+IMPROVEMENT
+Accuracy change: -0.0002
+Precision change: -0.0003
+Recall change: -0.0002
+F1 change: -0.0003

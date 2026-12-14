@@ -1,0 +1,73 @@
+======================================================================
+CIC-IDS2017 DATASET CLEANING REPORT
+======================================================================
+
+CSV files found: 8
+
+----------------------------------------------------------------------
+File: Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+Original rows: 225,745
+Cleaned rows: 223,082
+Missing/invalid rows encountered: 34
+Duplicate rows removed: 2,629
+Output: C:\Users\Admin\OneDrive - galgotiasuniversity.edu.in\Scans\Desktop\Threat_Intelligence_Cyber_Attack_System\data\processed\Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+
+----------------------------------------------------------------------
+File: Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+Original rows: 286,467
+Cleaned rows: 213,777
+Missing/invalid rows encountered: 371
+Duplicate rows removed: 72,319
+Output: C:\Users\Admin\OneDrive - galgotiasuniversity.edu.in\Scans\Desktop\Threat_Intelligence_Cyber_Attack_System\data\processed\Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+
+----------------------------------------------------------------------
+File: Friday-WorkingHours-Morning.pcap_ISCX.csv
+Original rows: 191,033
+Cleaned rows: 184,044
+Missing/invalid rows encountered: 122
+Duplicate rows removed: 6,867
+Output: C:\Users\Admin\OneDrive - galgotiasuniversity.edu.in\Scans\Desktop\Threat_Intelligence_Cyber_Attack_System\data\processed\Friday-WorkingHours-Morning.pcap_ISCX.csv
+
+----------------------------------------------------------------------
+File: Monday-WorkingHours.pcap_ISCX.csv
+Original rows: 529,918
+Cleaned rows: 502,650
+Missing/invalid rows encountered: 437
+Duplicate rows removed: 26,831
+Output: C:\Users\Admin\OneDrive - galgotiasuniversity.edu.in\Scans\Desktop\Threat_Intelligence_Cyber_Attack_System\data\processed\Monday-WorkingHours.pcap_ISCX.csv
+
+----------------------------------------------------------------------
+File: Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv
+Original rows: 288,602
+Cleaned rows: 252,790
+Missing/invalid rows encountered: 207
+Duplicate rows removed: 35,605
+Output: C:\Users\Admin\OneDrive - galgotiasuniversity.edu.in\Scans\Desktop\Threat_Intelligence_Cyber_Attack_System\data\processed\Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv
+
+----------------------------------------------------------------------
+File: Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv
+Original rows: 170,366
+Cleaned rows: 164,179
+Missing/invalid rows encountered: 135
+Duplicate rows removed: 6,052
+Output: C:\Users\Admin\OneDrive - galgotiasuniversity.edu.in\Scans\Desktop\Threat_Intelligence_Cyber_Attack_System\data\processed\Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv
+
+----------------------------------------------------------------------
+File: Tuesday-WorkingHours.pcap_ISCX.csv
+Original rows: 445,909
+Cleaned rows: 421,626
+Missing/invalid rows encountered: 264
+Duplicate rows removed: 24,019
+Output: C:\Users\Admin\OneDrive - galgotiasuniversity.edu.in\Scans\Desktop\Threat_Intelligence_Cyber_Attack_System\data\processed\Tuesday-WorkingHours.pcap_ISCX.csv
+
+----------------------------------------------------------------------
+File: Wednesday-workingHours.pcap_ISCX.csv
+Original rows: 692,703
+Cleaned rows: 610,492
+Missing/invalid rows encountered: 1,297
+Duplicate rows removed: 80,914
+Output: C:\Users\Admin\OneDrive - galgotiasuniversity.edu.in\Scans\Desktop\Threat_Intelligence_Cyber_Attack_System\data\processed\Wednesday-workingHours.pcap_ISCX.csv
+
+======================================================================
+CLEANING COMPLETED
+======================================================================

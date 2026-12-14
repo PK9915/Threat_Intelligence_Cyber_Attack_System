@@ -1,0 +1,77 @@
+======================================================================
+BEHAVIORAL FEATURE RANDOM FOREST MODEL RESULTS
+======================================================================
+
+Dataset rows: 254187
+Total features used: 87
+Training rows: 203349
+Testing rows: 50838
+
+Behavioral features:
+- Fwd_Bwd_Packet_Ratio
+- Fwd_Bwd_Byte_Ratio
+- Packet_Size_Ratio
+- Packet_Rate_Imbalance
+- Byte_Rate_Imbalance
+- TCP_Flag_Count
+- Activity_Ratio
+- Flow_Packet_Intensity
+- Flow_Byte_Intensity
+
+Accuracy: 0.9940
+Precision: 0.9941
+Recall: 0.9940
+F1 Score: 0.9940
+
+======================================================================
+CLASSIFICATION REPORT
+======================================================================
+
+                            precision    recall  f1-score   support
+
+                    BENIGN       1.00      1.00      1.00     32000
+                       Bot       0.89      0.99      0.94       390
+                      DDoS       1.00      1.00      1.00      4000
+             DoS GoldenEye       1.00      1.00      1.00      2057
+                  DoS Hulk       0.99      1.00      1.00      4000
+          DoS Slowhttptest       0.99      1.00      0.99      1046
+             DoS slowloris       0.99      0.99      0.99      1077
+               FTP-Patator       1.00      1.00      1.00      1186
+                Heartbleed       1.00      1.00      1.00         2
+              Infiltration       1.00      0.71      0.83         7
+                  PortScan       0.99      1.00      1.00      4000
+               SSH-Patator       1.00      1.00      1.00       644
+  Web Attack � Brute Force       0.71      0.74      0.73       294
+Web Attack � Sql Injection       1.00      0.50      0.67         4
+          Web Attack � XSS       0.36      0.34      0.35       131
+
+                  accuracy                           0.99     50838
+                 macro avg       0.93      0.89      0.90     50838
+              weighted avg       0.99      0.99      0.99     50838
+
+
+======================================================================
+TOP 20 FEATURES
+======================================================================
+
+                Feature  Importance
+       Destination Port    0.064608
+Init_Win_bytes_backward    0.046990
+  Fwd Packet Length Max    0.027849
+      Subflow Bwd Bytes    0.025725
+          Bwd Packets/s    0.025168
+      Bwd Header Length    0.023981
+ Bwd Packet Length Mean    0.023114
+  Bwd Packet Length Max    0.021227
+     Packet Length Mean    0.020999
+          Flow IAT Mean    0.020795
+         Flow Packets/s    0.020170
+   Avg Bwd Segment Size    0.019639
+           Flow IAT Std    0.019305
+          Fwd IAT Total    0.018823
+      Subflow Fwd Bytes    0.018724
+          Flow Duration    0.018701
+     Fwd_Bwd_Byte_Ratio    0.018324
+ Init_Win_bytes_forward    0.018269
+           Fwd IAT Mean    0.017735
+          Fwd Packets/s    0.017718

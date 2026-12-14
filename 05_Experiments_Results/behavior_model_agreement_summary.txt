@@ -1,0 +1,12 @@
+MAIN ML vs BEHAVIORAL ML AGREEMENT
+============================================================
+
+Total test samples: 50838
+Agreements: 47769
+Disagreements: 3069
+Agreement percentage: 93.96%
+
+Average Main ML confidence: 98.75%
+Average Behavioral confidence: 96.81%
+
+Strong agreement percentage: 91.97%

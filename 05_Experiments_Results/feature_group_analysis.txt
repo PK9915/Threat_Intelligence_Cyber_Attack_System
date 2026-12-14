@@ -1,0 +1,16 @@
+FEATURE GROUP COMPARISON
+======================================================================
+
+          Model  Feature_Count  Accuracy  Precision   Recall  F1_Score
+       Baseline             78  0.994433   0.994214 0.994433  0.994259
+Behavioral Only              9  0.973504   0.973144 0.973504  0.973003
+       Combined             87  0.994197   0.993950 0.994197  0.994008
+
+======================================================================
+CHANGE FROM BASELINE
+======================================================================
+
+          Model  Feature_Count  Accuracy_Change  Precision_Change  Recall_Change  F1_Change
+       Baseline             78         0.000000          0.000000       0.000000   0.000000
+Behavioral Only              9        -0.020929         -0.021071      -0.020929  -0.021256
+       Combined             87        -0.000236         -0.000264      -0.000236  -0.000251
